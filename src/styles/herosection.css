@@ -1,0 +1,51 @@
+.hero-section-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 6rem;
+  height: auto;
+}
+
+.section-heading {
+    font-size: 1.2rem;
+    font-weight:600;
+    position: relative;
+}
+
+.section-heading::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(to right, #ccc, #fff);
+}
+
+
+.section-main-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: -1.5rem;
+}
+
+
+.section-main-heading span {
+    color: #1CD98E;
+}
+
+.main-section-text {
+    color: #374151;
+    font-size: 1.2rem;
+    width: 80%;
+    margin-top: -1.5rem;
+}
+
+
+
+
+

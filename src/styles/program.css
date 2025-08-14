@@ -1,0 +1,108 @@
+/* Container for all cards */
+.my-program .program-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Individual card */
+.my-program .card-container {
+    position: relative;
+    background-color: #fff;
+    flex: 1 1 calc(33.333% - 2rem); /* 3 cards per row with gap */
+    max-width: 300px;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+/* Hover scale effect */
+.my-program .card-container:hover {
+    transform: translateY(-5px);
+}
+
+/* Card content */
+.my-program .card-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.my-program .card-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #111;
+}
+
+.my-program .card-desc {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Animated border using pseudo-elements */
+.my-program .card-container::before,
+.my-program .card-container::after {
+    content: '';
+    position: absolute;
+    background-color: #1cd98e;
+    transition: all 0.4s ease;
+}
+
+/* Horizontal lines (top & bottom) */
+.my-program .card-container::before {
+    height: 2px;
+    width: 0;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.my-program .card-container::after {
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Vertical lines (left & right using inner divs) */
+.my-program .card-container .line-left,
+.my-program .card-container .line-right {
+    position: absolute;
+    width: 2px;
+    height: 0;
+    background-color: #1cd98e;
+    transition: all 0.4s ease;
+}
+
+.my-program .card-container .line-left {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.my-program .card-container .line-right {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/* On hover, expand borders */
+.my-program .card-container:hover::before,
+.my-program .card-container:hover::after {
+    width: 100%;
+}
+
+.my-program .card-container:hover .line-left,
+.my-program .card-container:hover .line-right {
+    height: 100%;
+}

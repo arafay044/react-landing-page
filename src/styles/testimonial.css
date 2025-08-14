@@ -1,0 +1,122 @@
+.my-testimonial .testimonial-container {
+  width: auto;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.my-testimonial .testimonial-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.my-testimonial .testimonial-heading::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #ccc, #fff);
+}
+
+.my-testimonial .testimonial-main-heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.my-testimonial .card-container {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  transition: transform 0.5s ease;
+}
+
+.my-testimonial .testimonial-card {
+  max-width: 400px;
+  min-width: 350px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.my-testimonial .testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.my-testimonial .card-top {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.my-testimonial .card-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.my-testimonial .info {
+  text-align: left;
+}
+
+.my-testimonial .card-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.my-testimonial .designation {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
+
+.my-testimonial .card-bottom .description {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.my-testimonial .dots {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.my-testimonial .dot {
+  width: 12px;
+  height: 12px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.my-testimonial .dot.active {
+  background-color: #1cd98e;
+}
+
+/* Responsive: show 1 card per slide on small screens */
+@media (max-width: 768px) {
+  .my-testimonial .testimonial-card {
+    max-width: 100%;
+  }
+}
+
+

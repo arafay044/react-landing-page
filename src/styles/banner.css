@@ -1,0 +1,74 @@
+
+.my-banner {
+  background-color: #1E7F5E;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  width: 90%;
+  margin: 3rem auto;
+  height: 70vh;
+  border-radius: 30px;
+}
+
+.my-banner .banner-container {
+    width: 80%;
+}
+
+
+.my-banner .heading h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+
+.my-banner .banner-desc p {
+  font-size: 1rem;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+
+.my-banner .banner-button .banner-button {
+  border: none;
+  font-weight: bold;
+  padding: 1.2rem 3.5rem;
+  background: #fff;
+  border-radius: 100px;
+  border: 1px solid #000;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s ease, border 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  font-size: 1rem;
+}
+
+/* Arrow icon inside button */
+.my-banner .banner-button .arrow-icon {
+  position: absolute;
+  right: -25px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: right 0.3s ease, opacity 0.3s ease;
+  font-size: 1rem;
+}
+
+/* Button hover */
+.my-banner .banner-button .banner-button:hover .arrow-icon {
+  right: 30px;
+  opacity: 1;
+}
+
+.my-banner .banner-button .banner-button:hover {
+  background: #1CD98E;
+  border: 2px solid #1CD98E;
+  color: #000;
+}

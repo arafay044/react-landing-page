@@ -1,0 +1,154 @@
+
+.my-footer {
+  background-color: #031811; 
+  color: #fff;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.my-footer .footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.my-footer .footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+
+.my-footer .first-col {
+  flex: 1 1 250px;
+}
+
+.my-footer .first-col img {
+  width: 150px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.my-footer .first-col .desc p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.my-footer .first-col .icons {
+  display: flex;
+  gap: 15px;
+}
+
+.my-footer .first-col .icons svg {
+  font-size: 24px;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.my-footer .first-col .icons svg:hover {
+  color: #1CD98E;
+  transform: scale(1.2);
+}
+
+.my-footer .second-col,
+.my-footer .third-col {
+  flex: 1 1 180px;
+}
+
+.my-footer .second-col h2,
+.my-footer .third-col h2,
+.my-footer .fourth-col h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.my-footer .second-col ul,
+.my-footer .third-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.my-footer .second-col ul li,
+.my-footer .third-col ul li {
+  margin-bottom: 10px;
+}
+
+.my-footer .second-col ul li a,
+.my-footer .third-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.my-footer .second-col ul li a:hover,
+.my-footer .third-col ul li a:hover {
+  color: #1CD98E;
+}
+
+
+.my-footer .fourth-col {
+  flex: 1 1 250px;
+}
+
+.my-footer .fourth-col .whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+  margin-bottom: 15px;
+}
+
+.my-footer .fourth-col .whatsapp-link svg {
+  font-size: 20px;
+  color: #ccc;
+}
+
+.my-footer .fourth-col .whatsapp-link span {
+  color: #ccc;
+  font-weight: 600;
+}
+
+.my-footer .fourth-col .whatsapp-link:hover {
+  background-color: #0B2D1C;
+  color: #fff;
+  border: 1px solid #1CD98E;
+  box-shadow: 0 0 1px #0B2D1C;
+}
+
+.my-footer .fourth-col .whatsapp-link:hover span,
+.my-footer .fourth-col .whatsapp-link:hover svg {
+  color: #fff;
+}
+
+.my-footer .fourth-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-bottom {
+  background-color: #041F16;
+  text-align: center;
+  padding: 20px 40px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .my-footer .footer-grid {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .my-footer .first-col,
+  .my-footer .second-col,
+  .my-footer .third-col,
+  .my-footer .fourth-col {
+    flex: 1 1 100%;
+  }
+}

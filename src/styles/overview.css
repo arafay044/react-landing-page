@@ -1,0 +1,94 @@
+.my-overview .overview-container {
+    width: 80%;
+    padding: 0 6rem;
+    display: flex;
+    align-items: flex-start; 
+    gap: 4rem;
+    flex-wrap: wrap;
+}
+
+.my-overview .overview-left,
+.my-overview .overview-right {
+    flex: 1; 
+    min-width: 300px;
+}
+
+.my-overview .overview-heading {
+    font-size: 1.5rem;
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+    margin-left: 6rem; 
+    margin-top: 8rem;
+}
+
+.my-overview .overview-heading::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(to right, #ccc, #fff);
+}
+
+.my-overview .overview-left h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.my-overview .overview-left p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    word-spacing: 0.5rem;
+}
+
+.my-overview .btn-primary {
+    border: 2px solid #1cd98e;
+    background: transparent;
+    padding: 1rem 1.5rem;
+    border-radius: 100px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    color: #1cd98e;
+    z-index: 1;
+    transition: color 0.4s ease;
+}
+
+.my-overview .btn-primary::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background-color: #1cd98e;
+    z-index: -1;
+    transform: translateX(-100%) rotate(10deg); 
+    transition: all 0.4s ease-in-out;
+}
+
+.my-overview .btn-primary:hover::before {
+    transform: translateX(0) rotate(10deg); 
+}
+
+.my-overview .btn-primary:hover {
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    .my-overview .overview-container {
+        padding: 0 2rem;
+        flex-direction: column;
+    }
+    .my-overview .overview-heading {
+        margin-left: 0;
+        margin-top: 4rem;
+    }
+}

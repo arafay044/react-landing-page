@@ -1,0 +1,103 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.4rem;
+}
+
+header .navbar-logo {
+  width: 140px;
+  margin-bottom: 15px;
+}
+
+.navbar-logo img {
+  width: 100%;
+}
+
+.navbar-nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+}
+
+.navbar-nav ul li {
+  font-size: 1rem;
+  font-weight: 600;
+  position: relative;
+}
+
+.navbar-nav ul li::before{
+  content: "";
+  display: inline-block;
+  width: 0%;
+  height: 4px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: #1cd98e;
+  transition: all .3s linear;
+}
+
+.navbar-nav ul li:hover::before{
+  width: 100%;
+}
+
+
+.studentbot-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(90deg, #045c39, #1cd98e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.studentbot-link svg {
+  color: #1cd98e;
+}
+.navbar-nav a {
+  color: black;
+}
+
+.btn-primary {
+  border: 2px solid #1cd98e;
+  background: transparent;
+  padding: 1rem 1.5rem;
+  border-radius: 100px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  color: #1cd98e;
+  z-index: 1;
+}
+
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-color: #1cd98e;
+  z-index: -1;
+  transform: translateX(-100%) rotate(10deg); 
+  transition: all 0.4s ease-in-out;
+}
+
+.btn-primary:hover::before {
+  transform: translateX(0) rotate(10deg); 
+}
+
+.btn-primary:hover {
+  color: white;
+}
+
+
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    display: none;
+  }
+}

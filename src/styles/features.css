@@ -1,0 +1,214 @@
+.features-container {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+  gap: 6rem;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 5rem;
+}
+
+
+.left-side {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.outer-circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 2px solid #DBE2FD;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner-circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 2px solid #DBE2FD;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Needle for clock */
+.needle {
+  position: absolute;
+  width: 4px;           /* thickness */
+  height: 150px;        /* length of needle */
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  transform-origin: bottom center; 
+  border-radius: 2px;
+  transition: transform 0.5s ease, background-color 0.5s ease; /* smooth rotation & color change */
+  z-index: -3;           /* above inner circle */
+}
+
+
+
+.outer-box {
+  width: 200px;
+  height: 200px;
+  background: white;
+  border-radius: 10px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem ;
+  color: black;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.outer-box .icon {
+    padding-bottom: 4rem;
+    font-size: 2rem;
+}
+
+.inner-box {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  position: absolute;
+  top: 10;
+  left: 10;
+  z-index: 1;
+  transform: rotate(15deg);
+  transform-origin: center center;
+  opacity: 0.8;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+.digit {
+  position: absolute;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.digit1 { top: 0px; left: 50%; transform: translateX(-50%); }
+.digit2 { top: 50%; right: 5px; transform: translateY(-50%); }
+.digit3 { bottom: -1px; left: 50%; transform: translateX(-50%); }
+.digit4 { top: 50%; left: 5px; transform: translateY(-50%); }
+
+
+
+.icon {
+  position: absolute;
+  font-size: 24px;
+  color: #1CD98E;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+
+
+.digit1-icon { top: -30px; left: 50%; transform: translateX(-50%); }
+.digit2-icon { top: 50%; right: -30px; transform: translateY(-50%); }
+.digit3-icon { bottom: -30px; left: 50%; transform: translateX(-50%); }
+.digit4-icon { top: 50%; left: -30px; transform: translateY(-50%); }
+
+
+
+.right-side {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.right-top {
+  display: flex;
+  gap: 1rem;
+}
+
+.right-top .link {
+  width: 40px;
+  height: 40px;
+  background: #1CD98E;
+  border-radius: 50%;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.right-top .link:hover {
+  transform: scale(1.2);
+  background: #0fa86a;
+}
+
+.right-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: all 1s ease;
+}
+
+.right-card .step {
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  padding: .2rem .7rem;
+  border-radius: 100px;
+}
+
+.right-card .Card.Heading {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  color: #111;
+}
+
+.right-card .card-desc {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.right-card hr {
+  border: none;
+  height: 1px;
+  background: #DBE2FD;
+  margin: 1rem 0;
+}
+
+.card-btn {
+  background: #1CD98E;
+  border: none;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-btn .btn-icon {
+    margin-left: 1rem;
+    font-size: .8rem;
+}
+.card-btn:hover {
+  background: #0fa86a;
+  transform: translateY(-2px);
+}
